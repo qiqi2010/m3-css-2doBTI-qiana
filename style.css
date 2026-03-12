@@ -6,4 +6,98 @@
             background-color: rgb(73, 98, 49);
             color: rgb(189, 189, 145);}
 
-     p{font-size: 16px;}
+ /* Alineacion de textos */
+ #articulo1{
+    text-align: center;
+    /* puede tener los siguientes valores 
+    auto
+    left, right, center, justify 
+    Tambien exiten otros atributos para alinear
+     -  text-align
+     - text-align-last
+     - vertical-align
+     - direction
+     - unicode-bidi*/
+ }
+ /* Decoraciones de texto*/
+ #articulo1Titulo{
+    /*
+     - text-decoration-line
+     - text-decoration-color
+     - text-decoration-style
+     - text-decoration-thickness
+    */
+    text-decoration-line: underline;
+    /* solid, double, dotted dashed wavy*/
+    /* underline overline line-through*/
+    text-decoration-color: rgb(92, 255, 4);
+    text-decoration-style: wavy;
+    text-decoration-thickness: 5px;
+ }
+
+ #articulo1Detalle{
+    text-decoration: underline wavy rgb(111, 255, 0);
+ }
+
+ /* Trasformaciones de texto */
+ #articulo2Detalle{
+    text-transform: uppercase; 
+
+    /* none, lowecase, uppercase, capitalize */
+ }
+
+ /* Espaciados de textos */
+ #articulo3Detalle{
+    text-indent: 50px;
+    letter-spacing: 2px;
+    line-height: 2.1;
+    white-space: pre-wrap;
+ }
+ 
+/* SOMBRAS EN LOS TEXTOS */
+#articulo2Titulo{
+    color: rgb(0, 0, 0);
+    text-shadow: 3px 3px 5px rgb(255, 251, 243);
+    letter-spacing: 10px;
+    /* Fuente en css */
+    font-family: "Rubik Puddles";
+/* Font-size (xx-small, x-small, small, medium, large, x-large, xx-large 
+Se pueden especificar los tamaños en:
+px, em, rem, %, vw, smaller and larger;
+*/
+font-size: xx-large;
+}
+
+#articuloSeccion{
+    border:solid 1px black;
+    padding: 10px;
+    background-color: rgb(103, 103, 103);
+}
+/*#articulo1, #articulo2, #articulo3{
+    border: solid 1px rgb(0, 0, 0);
+    margin: 10px;
+}*/
+#articulo1{
+    background-color: rgb(129, 142, 116);
+    padding: 10px;
+    border-left: inset 30px rgb(126, 169, 135);
+    margin: 10px;
+}
+
+#articulo2{
+    background-color: rgb(162, 131, 131);
+    padding: 10px;
+    border-top: 30px coral;
+    margin: 10px;
+}
+#articulo3{
+    background-color: rgb(123, 184, 184);
+    padding: 10px;
+    border-bottom: dashed 10px rgb(53, 58, 78);
+    /* ESTILOS DE BORDES 
+    border-style
+    dotted, dashed, solid,
+    double, goove,ridge, insert */
+    border-radius: 21px;
+
+    }
